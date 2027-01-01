@@ -17,10 +17,10 @@ Minimal multi-arch container images for various tools based on Wolfi.
 <td>
     <code>2</code>
     <code>2-dev</code>
-    <code>2.39</code>
-    <code>2.39-dev</code>
-    <code>2.39.3</code>
-    <code>2.39.3-dev</code>
+    <code>2.44</code>
+    <code>2.44-dev</code>
+    <code>2.44.11</code>
+    <code>2.44.11-dev</code>
     <code>latest</code>
     <code>latest-dev</code>
 </td>
@@ -35,10 +35,10 @@ Minimal multi-arch container images for various tools based on Wolfi.
 <td>
     <code>8</code>
     <code>8-dev</code>
-    <code>8.23</code>
-    <code>8.23-dev</code>
-    <code>8.23.0</code>
-    <code>8.23.0-dev</code>
+    <code>8.24</code>
+    <code>8.24-dev</code>
+    <code>8.24.0</code>
+    <code>8.24.0-dev</code>
     <code>latest</code>
     <code>latest-dev</code>
 </td>
@@ -53,10 +53,10 @@ Minimal multi-arch container images for various tools based on Wolfi.
 <td>
     <code>29</code>
     <code>29-dev</code>
-    <code>29.9</code>
-    <code>29.9-dev</code>
-    <code>29.9.2</code>
-    <code>29.9.2-dev</code>
+    <code>29.10</code>
+    <code>29.10-dev</code>
+    <code>29.10.2</code>
+    <code>29.10.2-dev</code>
     <code>latest</code>
     <code>latest-dev</code>
 </td>
@@ -69,8 +69,8 @@ Minimal multi-arch container images for various tools based on Wolfi.
 </td>
 
 <td>
-    <code>591</code>
-    <code>591-dev</code>
+    <code>596</code>
+    <code>596-dev</code>
     <code>latest</code>
     <code>latest-dev</code>
 </td>
@@ -85,10 +85,10 @@ Minimal multi-arch container images for various tools based on Wolfi.
 <td>
     <code>2</code>
     <code>2-dev</code>
-    <code>2.56</code>
-    <code>2.56-dev</code>
-    <code>2.56.0</code>
-    <code>2.56.0-dev</code>
+    <code>2.98</code>
+    <code>2.98-dev</code>
+    <code>2.98.0</code>
+    <code>2.98.0-dev</code>
     <code>latest</code>
     <code>latest-dev</code>
 </td>
@@ -103,10 +103,10 @@ Minimal multi-arch container images for various tools based on Wolfi.
 <td>
     <code>1</code>
     <code>1-dev</code>
-    <code>1.37</code>
-    <code>1.37-dev</code>
-    <code>1.37.2</code>
-    <code>1.37.2-dev</code>
+    <code>1.38</code>
+    <code>1.38-dev</code>
+    <code>1.38.0</code>
+    <code>1.38.0-dev</code>
     <code>latest</code>
     <code>latest-dev</code>
 </td>
@@ -121,10 +121,10 @@ Minimal multi-arch container images for various tools based on Wolfi.
 <td>
     <code>3</code>
     <code>3-dev</code>
-    <code>3.7</code>
-    <code>3.7-dev</code>
-    <code>3.7.4</code>
-    <code>3.7.4-dev</code>
+    <code>3.6</code>
+    <code>3.6-dev</code>
+    <code>3.6.16</code>
+    <code>3.6.16-dev</code>
     <code>latest</code>
     <code>latest-dev</code>
 </td>
